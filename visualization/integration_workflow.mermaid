@@ -1,0 +1,53 @@
+graph TB
+    subgraph "Multiscale Skin Model"
+        A[Tensor Field Model] --> B[Gradient Dynamics]
+        B --> C[Cross-Scale Coupling]
+        C --> D[Scale Mappings]
+        
+        A1[Molecular Scale<br/>Lipids, Proteins, pH] --> A
+        A2[Cellular Scale<br/>Keratinocytes, Differentiation] --> A
+        A3[Tissue Scale<br/>Barrier Function, Mechanics] --> A
+        A4[Organ Scale<br/>Homeostasis, Adaptation] --> A
+    end
+    
+    subgraph "OpenCog Unified Base"
+        E[Atomspace Hypergraph] --> F[Cognitive Patterns]
+        F --> G[Emergent Phenomena Detection]
+        G --> H[Distributed Cognition]
+        
+        E1[Concept Nodes] --> E
+        E2[Predicate Nodes] --> E
+        E3[Evaluation Links] --> E
+        E4[Tensor Links] --> E
+    end
+    
+    subgraph "Cognitive Agents"
+        I[Deep Tree Echo<br/>Novelty Detection] --> J[Pattern Recognition]
+        K[Marduk<br/>Structured Analysis] --> L[Categorical Logic]
+        M[CEO<br/>JAX Coordination] --> N[Neural Computation]
+        
+        J --> O[Agent Communication]
+        L --> O
+        N --> O
+    end
+    
+    subgraph "Integration Layer"
+        P[Atomspace Bridge] --> Q[Pattern Mapping]
+        Q --> R[Emergent Observer]
+        R --> S[Cognitive Interface]
+    end
+    
+    D --> P
+    H --> P
+    O --> S
+    
+    S --> T[Integrated System]
+    T --> U[Simulation Engine]
+    U --> V[Analysis & Insights]
+    
+    style A fill:#e1f5fe
+    style E fill:#f3e5f5
+    style I fill:#e8f5e8
+    style P fill:#fff3e0
+    style T fill:#ffebee
+
