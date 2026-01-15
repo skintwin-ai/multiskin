@@ -81,7 +81,7 @@ This project represents a groundbreaking approach to biological modeling that co
 
 ```bash
 # Clone the repository
-git clone https://github.com/o9nn/multiskin.git
+git clone https://github.com/skintwin-ai/multiskin.git
 cd multiskin
 
 # Backend setup
@@ -258,8 +258,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📧 Contact
 
 - **Project Website**: [https://77h9ikczkxjz.manus.space](https://77h9ikczkxjz.manus.space)
-- **GitHub**: [https://github.com/o9nn/multiskin](https://github.com/o9nn/multiskin)
-- **Issues**: [https://github.com/o9nn/multiskin/issues](https://github.com/o9nn/multiskin/issues)
+- **GitHub**: [https://github.com/skintwin-ai/multiskin](https://github.com/skintwin-ai/multiskin)
+- **Issues**: [https://github.com/skintwin-ai/multiskin/issues](https://github.com/skintwin-ai/multiskin/issues)
 
 ## 🌟 Star History
 
